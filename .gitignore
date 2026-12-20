@@ -1,0 +1,18 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+/target/
+/dist/
+/ios/build/
+/ios/PolyDesk.xcodeproj/
+/ios/Payload/
+/ios/*.ipa
+*.ipa
+*.old
+*.staged
+vault.json
+vaults/
+*.pem
+*.key
+config.toml
+paper_state.json
+.env
+.DS_Store
